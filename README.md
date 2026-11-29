@@ -13,7 +13,7 @@
 
 ### 𝕷𝖚𝖎𝖟-𝐕𝖆𝖉 ༒
 - 📈 **𝗖𝗥𝗘𝗘𝗗-𝕏** creator 
-- 🤖 **Trading & Trading bots** builder
+- 🤖 **WhatsApp  & Trading bots** builder
 - 💀 **Autonomous AI Agents** initiator
 
 ### 🛠️ Tech I work with
