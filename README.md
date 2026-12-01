@@ -31,20 +31,6 @@
 ╚══════════════════════════════════════════════════════════════╝
 ```
 
-## About me
-
-I build software projects focused on practical automation, AI-assisted workflows, and useful developer tools. I enjoy working across Python and JavaScript ecosystems, experimenting with backend systems, and building directly from a Linux/Termux environment.
-
-## Selected projects
-
-| Project | Description | Link |
-|---|---|---|
-| **CREED-X** | Trading workspace with bots, tools, and analytics | [Open project](https://creed-x-mjp3.onrender.com) |
-| **Trading Bots** | Deriv automation and Python-based strategy experiments | Project work |
-| **WhatsApp Bots** | Automation workflows and smart assistants | Project work |
-| **Luiz AI / AI Agents** | Python-based assistant and autonomous-agent experiments | Project work |
-| **CODACO** | Synchronized viewing and chat experience for friends | Project work |
-
 ## Technology toolkit
 
 <p>
