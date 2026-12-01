@@ -46,10 +46,10 @@
 
 ## Current interests
 
-- **𝗖𝗥𝗘𝗘𝗗-𝕏**creator 
-- **Autonomous AI Agents**initiator 
-- **Trading & WhatsApp Bot**builder
-- **Kali GMA**owner
+- **𝗖𝗥𝗘𝗘𝗗-𝕏** creator 
+- **Autonomous AI Agents** initiator 
+- **Trading & WhatsApp Bot** builder
+- **Kali GMA** owner
 
 ## Connect
 
