@@ -2,7 +2,7 @@
   <img src="luiz-profile.gif" width="100%" alt="Animated Luiz profile artwork" />
 </p>
 
-<h1 align="center">Luiz Vad <code>💀</code></h1>
+<h1 align="center">Hi! I'm <code>𝐋</code></h1>
 
 <p align="center">
   <strong>Software Developer · Automation Builder · AI Agent Enthusiast</strong><br />
@@ -46,10 +46,10 @@
 
 ## Current interests
 
-- Engineering useful AI agents and tool-driven workflows
-- Backend development and API integrations
-- Practical automation and developer productivity
-- Building and testing projects in Linux and Android environments
+- **𝗖𝗥𝗘𝗘𝗗-𝕏**creator 
+- **Autonomous AI Agents**initiator 
+- **Trading & WhatsApp Bot**builder
+- **Kali GMA**owner
 
 ## Connect
 
