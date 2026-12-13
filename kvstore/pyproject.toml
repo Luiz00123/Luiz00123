@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kvstore"
+version = "0.1.0"
+description = "Transactional in-memory key-value store with TTL, LRU eviction and JSON persistence"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[project.scripts]
+kvstore = "kvstore.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["kvstore*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
