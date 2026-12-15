@@ -27,7 +27,7 @@
 
 <pre align="center">
 ╔══════════════════════════════════════════════════╗
-║  L U I Z  /  SOFTWARE • AUTOMATION • AI SYSTEMS.          ║
+║      L U I Z  /  SOFTWARE • AUTOMATION • AI SYSTEMS.      ║
 ╚══════════════════════════════════════════════════╝
 </pre>
 
@@ -47,9 +47,9 @@
 ## Current interests
 
 - 𝗖𝗥𝗘𝗘𝗗-𝕏 creator
-- Autonomous AI Agents initiator
-- Trading & WhatsApp Bot builder
-- Kali GMA owner
+**Autonomous AI Agents** initiator
+**Trading & WhatsApp Bot** builder
+**CYBORG AI Agent** owner
 
 ## Connect
 
