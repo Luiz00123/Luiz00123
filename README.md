@@ -16,7 +16,7 @@
 </p>---
 
 ╔══════════════════════════════════════════════════════════════╗                
-║              L U I Z   /   SOFTWARE • AUTOMATION • AI SYSTEMS           ║
+║                               L U I Z   /   SOFTWARE • AUTOMATION • AI SYSTEMS           ║
 ╚══════════════════════════════════════════════════════════════╝
 
 Technology toolkit
