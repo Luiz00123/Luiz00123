@@ -50,6 +50,7 @@
 - **Autonomous AI Agents** initiator
 - **Trading & WhatsApp Bot** builder
 - **CYBORG AI Agent** owner
+- **Mobile Games** designer 
 
 ## Connect
 
