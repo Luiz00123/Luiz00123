@@ -27,7 +27,7 @@
 
 <pre align="center">
 ╔══════════════════════════════════════════════════╗
-║  L U I Z  /  SOFTWARE • AUTOMATION • AI SYSTEMS  ║
+║  L U I Z  /  SOFTWARE • AUTOMATION • AI SYSTEMS.          ║
 ╚══════════════════════════════════════════════════╝
 </pre>
 
