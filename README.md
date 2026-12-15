@@ -47,9 +47,9 @@
 ## Current interests
 
 - 𝗖𝗥𝗘𝗘𝗗-𝕏 creator
-**Autonomous AI Agents** initiator
-**Trading & WhatsApp Bot** builder
-**CYBORG AI Agent** owner
+- **Autonomous AI Agents** initiator
+- **Trading & WhatsApp Bot** builder
+- **CYBORG AI Agent** owner
 
 ## Connect
 
