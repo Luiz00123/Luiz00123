@@ -46,17 +46,17 @@
 
 ## Current interests
 
-- 𝗖𝗥𝗘𝗘𝗗-𝕏 creator
+- **𝗖𝗥𝗘𝗘𝗗-𝕏** creator
 - **Autonomous AI Agents** initiator
 - **Trading & WhatsApp Bot** builder
 - **CYBORG AI Agent** owner
 
 ## Connect
 
-- Email: [luizvad3@gmail.com](mailto:luizvad3@gmail.com)
-- GitHub: [github.com/Luiz00123](https://github.com/Luiz00123)
-- CREED-X: [creed-x-mjp3.onrender.com](https://creed-x-mjp3.onrender.com)
-- Location: Tanzania 🇹🇿
+- **Email**: [luizvad3@gmail.com](mailto:luizvad3@gmail.com)
+- **GitHub** [github.com/Luiz00123](https://github.com/Luiz00123)
+- **VENOX** [luiz-games.onrender.com](https://luiz-games.onrender.com)
+- **Location** Tanzania 🇹🇿
 
 ---
 
